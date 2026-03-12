@@ -1,0 +1,33 @@
+name: pnChatFilter
+version: '1.0-SNAPSHOT'
+main: ru.privatenull.pnChatFilter
+api-version: '1.18'
+authors: [ privatenull ]
+commands:
+  chatfilter:
+    description: Управление pnChatFilter
+    aliases: [ cf, pcf ]
+    permission: pnchatfilter.admin
+
+permissions:
+  pnchatfilter.moder:
+    description: Получать уведомления о нарушениях в чате
+    default: false
+  pnchatfilter.admin:
+    description: Доступ к командам плагина
+    default: op
+  pnchatfilter.bypass.all:
+    description: Обход всех фильтров
+    default: false
+  pnchatfilter.bypass.ads:
+    description: Обход фильтра рекламы (IP)
+    default: false
+  pnchatfilter.bypass.caps:
+    description: Обход фильтра капса
+    default: false
+  pnchatfilter.bypass.utf:
+    description: Обход фильтра UTF символов
+    default: false
+  pnchatfilter.bypass.words:
+    description: Обход фильтра слов
+    default: false

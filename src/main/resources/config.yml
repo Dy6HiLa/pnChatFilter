@@ -1,0 +1,156 @@
+settings:
+  mode: "replacement"
+  replacement: "*"
+
+blockIpAddress:
+  enable: true
+  allowedIps:
+    - "127.0.0.1"
+    - "127 0 0 1"
+    - "127,0,0,1"
+
+checkedCommands:
+  - "/msg $arg"
+  - "/tell $arg"
+  - "/w $arg"
+  - "/whisper $arg"
+  - "/message $arg"
+  - "/m $arg"
+  - "/r $arg"
+  - "/reply $arg"
+  - "/broadcast"
+  - "/bc"
+
+antiCaps:
+  enable: true
+  minLength: 4
+  maxCapsPercent: 30
+
+blockUtf:
+  enable: true
+  allowedChars: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 .,!?@#$%^&*()-_=+[]{};:'\"\\|/<>`~"
+  allowedLanguages:
+    - "russian"
+    - "english"
+    - "european"
+    - "numbers"
+    - "punctuation"
+
+replacers:
+  1:
+    in: "с"
+    out: "c"
+  2:
+    in: "а"
+    out: "a"
+  3:
+    in: "е"
+    out: "e"
+  4:
+    in: "о"
+    out: "o"
+  5:
+    in: "р"
+    out: "p"
+  6:
+    in: "м"
+    out: "m"
+  7:
+    in: "х"
+    out: "x"
+  8:
+    in: "у"
+    out: "y"
+  9:
+    in: "и"
+    out: "u"
+  10:
+    in: "к"
+    out: "k"
+  11:
+    in: "т"
+    out: "t"
+  12:
+    in: "в"
+    out: "b"
+  13:
+    in: "н"
+    out: "h"
+
+bannedWords:
+  lowTarget:
+    - "блин"
+    - "блять"
+    - "чёрт"
+    - "хрень"
+  highTarget:
+    - "r u"
+    - "m c"
+    - "f u n"
+    - "c o m"
+    - "p w"
+    - "s u"
+    - "mc"
+    - "play"
+    - "dsc.gg"
+    - "discord"
+    - "t.me"
+    - "https"
+    - ".ru"
+    - ".pw"
+    - ".su"
+    - ".com"
+    - ".fun"
+    - ".net"
+    - ".org"
+    - ".gg"
+    - ".xyz"
+    - "хуй"
+    - "пизда"
+    - "блядь"
+    - "ебать"
+    - "пиздец"
+    - "мудак"
+    - "залупа"
+    - "шлюха"
+    - "долбоёб"
+    - "долбоеб"
+    - "ублюдок"
+
+allowedWords:
+  highTarget:
+    - "https://vk.com/yourpage"
+    - "t.me/yourpage"
+    - "play.yourserver.ru"
+    - "mc.yourserver.ru"
+
+moder-notify:
+  enabled: true
+  format:
+    - "§8§m                                        "
+    - "§c§l⚠ §fНарушение §8| §7{source}"
+    - "§7Игрок: §e{player}"
+    - "§7Тип: §c{type}"
+    - "§7Сообщение: §f{message}"
+    - "§8§m                                        "
+
+actions:
+  highTargetDetected:
+    - "[Message] &8[&bpnChatFilter&8] &fВаше сообщение содержит &cзапрещённые слова&f!"
+    - "[Sound] ENTITY_VILLAGER_NO"
+  lowTargetDeleted:
+    - "[Message] &8[&bpnChatFilter&8] &fВаше сообщение &cудалено&f по фильтру слов."
+    - "[Sound] ENTITY_VILLAGER_NO"
+  lowTargetReplacement:
+    - "[Message] &8[&bpnChatFilter&8] &fЧасть вашего сообщения &cзаменена&f фильтром."
+  utfSymbolsDetected:
+    - "[Message] &8[&bpnChatFilter&8] &fВаше сообщение содержит &cзапрещённые символы&f!"
+    - "[Sound] ENTITY_VILLAGER_NO"
+  capsDetected:
+    - "[Message] &8[&bpnChatFilter&8] &fНе пишите &cбольшими буквами&f!"
+    - "[Sound] ENTITY_VILLAGER_NO"
+  ipAddressDetected:
+    - "[Message] &8[&bpnChatFilter&8] &fВ вашем сообщении обнаружен &cIP-адрес&f!"
+    - "[Sound] ENTITY_VILLAGER_NO"
+  signDetected:
+    - "[Sound] ENTITY_VILLAGER_NO"
